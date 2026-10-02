@@ -1,0 +1,4 @@
+experiment,accuracy,precision_fake,recall_fake,f1_fake
+Raw text (with shortcuts),0.9853,0.9907,0.9765,0.9836
+Cleaned text,0.9741,0.981,0.9614,0.9711
+Headline only,0.9387,0.9545,0.9075,0.9304

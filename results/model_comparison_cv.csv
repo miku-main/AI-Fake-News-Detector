@@ -1,0 +1,4 @@
+model,accuracy,precision_fake,recall_fake,f1_fake,f1_std
+Linear SVM,0.9858,0.9882,0.9803,0.9842,0.0012
+Logistic Regression,0.9735,0.9787,0.9623,0.9704,0.0011
+Naive Bayes,0.9442,0.9439,0.9318,0.9378,0.0043
